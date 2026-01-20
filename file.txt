@@ -1,1 +1,2 @@
-Hello
+Hello Class!
+How are you doing now?
